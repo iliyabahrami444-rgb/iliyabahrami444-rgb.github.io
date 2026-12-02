@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#070b08">
+  <meta name="description" content="وب‌سایت شخصی ایلیا بهرامی؛ برنامه‌نویس و علاقه‌مند به ساخت ایده‌های دیجیتال.">
+  <title>ILIYA.DEV — Personal Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800&family=Share+Tech+Mono&family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#070b08;--panel:#0b130e;--panel2:#0e1912;--green:#57ff87;--green2:#18c95a;--muted:#91a99a;--line:#1b3b27;--white:#eaffef}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Vazirmatn,sans-serif;overflow-x:hidden}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 75% 15%,#12351c55,transparent 35%),radial-gradient(ellipse at 10% 70%,#0a291855,transparent 32%),linear-gradient(#57ff8708 1px,transparent 1px),linear-gradient(90deg,#57ff8708 1px,transparent 1px);background-size:auto,auto,42px 42px,42px 42px}
+    body:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:5;opacity:.12;background:repeating-linear-gradient(0deg,transparent 0 3px,#000 4px 5px)}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+    .nav{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+    .logo{font:800 21px Orbitron,sans-serif;direction:ltr;color:var(--green);letter-spacing:1px;text-shadow:0 0 18px #57ff8766}
+    .logo span{color:#d8ffe3}.navlinks{display:flex;gap:26px;color:#a8bcae;font-size:13px}.navlinks a:hover{color:var(--green)}
+    .status{font:12px 'Share Tech Mono',monospace;direction:ltr;color:var(--green);border:1px solid #245c37;padding:8px 12px;border-radius:4px;background:#0b1c11}
+    .dot{display:inline-block;width:7px;height:7px;background:var(--green);border-radius:50%;margin-right:7px;box-shadow:0 0 10px var(--green)}
+    .hero{min-height:650px;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:60px;padding:70px 0}
+    .eyebrow{font:13px 'Share Tech Mono',monospace;color:var(--green);direction:ltr;text-align:right;letter-spacing:2px}
+    h1{font-size:clamp(38px,6vw,72px);line-height:1.2;margin:20px 0 14px;font-weight:800;letter-spacing:-2px}
+    h1 .en{font:800 clamp(36px,6vw,68px) Orbitron,sans-serif;direction:ltr;display:block;color:var(--green);text-shadow:0 0 28px #57ff8740}
+    .lead{font-size:16px;line-height:2.1;color:#a6b9ab;max-width:570px}
+    .typed{color:var(--green);font-family:'Share Tech Mono',monospace;direction:ltr;display:inline-block;border-left:2px solid var(--green);padding-left:5px;min-height:1.4em}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+    .btn{padding:12px 20px;border:1px solid var(--green);border-radius:5px;font-weight:700;font-size:13px;transition:.25s;display:inline-flex;align-items:center;gap:8px}
+    .btn.primary{background:var(--green);color:#061109;box-shadow:0 0 24px #57ff8728}.btn:hover{transform:translateY(-3px);box-shadow:0 0 24px #57ff8755}
+    .btn.ghost{color:var(--green);background:#0b160e}
+    .terminal{direction:ltr;background:#09110c;border:1px solid #285438;border-radius:10px;overflow:hidden;box-shadow:0 0 55px #21e65b13, inset 0 0 35px #0e2815}
+    .termhead{height:43px;background:#101b14;border-bottom:1px solid #1e3c28;display:flex;align-items:center;padding:0 14px;gap:7px}
+    .ball{width:9px;height:9px;border-radius:50%;background:#ff5f57}.ball:nth-child(2){background:#febc2e}.ball:nth-child(3){background:#28c840}
+    .termname{margin-left:auto;color:#779481;font:11px 'Share Tech Mono',monospace}
+    .termcontent{padding:24px 22px 28px;font:13px/2 'Share Tech Mono',monospace;color:#b8d7c0}
+    .termcontent .g{color:var(--green)}.termcontent .dim{color:#668270}.bigmark{font:800 72px Orbitron,sans-serif;color:#57ff871c;text-align:center;padding:8px 0 18px;text-shadow:0 0 30px #57ff8710}
+    .section{padding:70px 0}.sectionhead{display:flex;align-items:center;gap:15px;margin-bottom:28px}.sectionhead h2{font-size:25px;margin:0}.sectionhead span{font:12px 'Share Tech Mono',monospace;color:var(--green);direction:ltr}.sectionhead:after{content:"";height:1px;background:var(--line);flex:1}
+    .aboutgrid{display:grid;grid-template-columns:1.2fr .8fr;gap:20px}.card{background:linear-gradient(145deg,#0d1811,#09100c);border:1px solid var(--line);border-radius:9px;padding:25px;position:relative;overflow:hidden}.card:before{content:"";position:absolute;top:0;right:0;width:70px;height:2px;background:var(--green);box-shadow:0 0 15px var(--green)}
+    .card p{color:#a7baac;line-height:2.1;font-size:14px;margin:0}.mini-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.mini{padding:16px;background:#0a150e;border:1px solid #1a3824;border-radius:6px}.mini strong{display:block;color:var(--green);font:20px Orbitron,sans-serif;direction:ltr}.mini small{color:#91a99a}
+    .skills{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.skill{padding:20px 15px;text-align:center;border:1px solid var(--line);background:#0a130d;border-radius:7px;transition:.25s}.skill:hover{border-color:var(--green);transform:translateY(-4px);box-shadow:0 10px 30px #57ff8710}.skill b{display:block;font:15px Orbitron,sans-serif;direction:ltr;color:var(--green);margin-bottom:8px}.skill small{color:#8ea596}
+    .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.project{padding:22px;border:1px solid var(--line);border-radius:8px;background:#0a130d}.projecttop{display:flex;justify-content:space-between;color:var(--green);font:12px 'Share Tech Mono',monospace;direction:ltr}.project h3{margin:16px 0 8px;font-size:17px}.project p{color:#91a99a;font-size:13px;line-height:2;margin:0 0 16px}.tag{display:inline-block;border:1px solid #245c37;color:#8ceca8;padding:4px 8px;border-radius:3px;font:10px 'Share Tech Mono',monospace;direction:ltr;margin-left:5px}
+    .contact{display:flex;align-items:center;justify-content:space-between;gap:25px}.contact p{color:#9bb0a1;line-height:2}.footer{border-top:1px solid var(--line);padding:24px 0;color:#6e8877;font:11px 'Share Tech Mono',monospace;direction:ltr;display:flex;justify-content:space-between}
+    .reveal{opacity:0;transform:translateY(18px);transition:.7s}.reveal.show{opacity:1;transform:none}
+    @media(max-width:800px){.hero{grid-template-columns:1fr;gap:35px;padding:55px 0}.terminal{max-width:600px}.aboutgrid{grid-template-columns:1fr}.skills{grid-template-columns:repeat(2,1fr)}.navlinks{display:none}.hero{min-height:auto}.contact{align-items:flex-start;flex-direction:column}}
+    @media(max-width:520px){.wrap{width:min(100% - 28px,1120px)}.status{font-size:10px}.hero{padding:48px 0}.lead{font-size:14px}.section{padding:48px 0}.projects{grid-template-columns:1fr}.footer{gap:12px;flex-direction:column}.termcontent{font-size:11px}}
+  </style>
+</head>
+<body>
+  <header class="wrap nav">
+    <a class="logo" href="#home">ILIYA<span>.DEV</span></a>
+    <nav class="navlinks"><a href="#about">درباره من</a><a href="#skills">مهارت‌ها</a><a href="#projects">پروژه‌ها</a><a href="#contact">ارتباط</a></nav>
+    <div class="status"><i class="dot"></i>SYSTEM ONLINE</div>
+  </header>
+
+  <main>
+    <section class="wrap hero" id="home">
+      <div>
+        <div class="eyebrow">// WELCOME TO MY DIGITAL SPACE</div>
+        <h1>سلام، من ایلیا هستم <span class="en">ILIYA B.</span></h1>
+        <p class="lead">علاقه‌مند به دنیای برنامه‌نویسی، طراحی وب و ساختن چیزهایی که از یک ایده ساده شروع می‌شن.<br>اینجا گوشه‌ای از مسیر و پروژه‌های منه.</p>
+        <p style="color:#91a99a;font-size:14px">در حال یادگیری و ساختن: <span class="typed" id="typed">WEB DEVELOPMENT</span></p>
+        <div class="actions"><a class="btn primary" href="#projects">مشاهده پروژه‌ها ↙</a><a class="btn ghost" href="#contact">ارتباط با من</a></div>
+      </div>
+      <div class="terminal">
+        <div class="termhead"><i class="ball"></i><i class="ball"></i><i class="ball"></i><span class="termname">guest@iliya — terminal</span></div>
+        <div class="termcontent">
+          <div class="bigmark">1010</div>
+          <div><span class="g">guest@iliya</span>:~$ whoami</div>
+          <div class="g">Iliya Bahrami</div>
+          <div><span class="g">guest@iliya</span>:~$ interests --list</div>
+          <div>01. Web Development</div><div>02. Programming</div><div>03. UI / UX Design</div>
+          <div><span class="g">guest@iliya</span>:~$ status</div>
+          <div class="g">Learning • Building • Improving<span class="dim"> _</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section reveal" id="about">
+      <div class="sectionhead"><h2>درباره من</h2><span>// ABOUT_ME</span></div>
+      <div class="aboutgrid">
+        <div class="card"><p>من ایلیا بهرامی‌ام؛ به تکنولوژی و دنیای ساختن با کد علاقه دارم. هدفم اینه که مهارت‌هام رو قدم‌به‌قدم توسعه بدم، پروژه‌های واقعی بسازم و ایده‌هام رو به تجربه‌های دیجیتال تبدیل کنم. این وب‌سایت هم دفترچه‌ای از مسیر یادگیری و کارهای منه.</p></div>
+        <div class="mini-grid"><div class="mini"><strong>01</strong><small>همیشه در حال یادگیری</small></div><div class="mini"><strong>24/7</strong><small>کنجکاو و ایده‌پرداز</small></div><div class="mini"><strong>CODE</strong><small>علاقه‌مند به برنامه‌نویسی</small></div><div class="mini"><strong>BUILD</strong><small>تبدیل ایده به پروژه</small></div></div>
+      </div>
+    </section>
+
+    <section class="wrap section reveal" id="skills">
+      <div class="sectionhead"><h2>مهارت‌ها و علایق</h2><span>// TECH_STACK</span></div>
+      <div class="skills">
+        <div class="skill"><b>HTML5</b><small>ساختار صفحات وب</small></div><div class="skill"><b>CSS3</b><small>طراحی و استایل</small></div><div class="skill"><b>JAVASCRIPT</b><small>تعامل و پویایی</small></div><div class="skill"><b>PYTHON</b><small>برنامه‌نویسی</small></div>
+      </div>
+    </section>
+
+    <section class="wrap section reveal" id="projects">
+      <div class="sectionhead"><h2>پروژه‌ها</h2><span>// SELECTED_WORKS</span></div>
+      <div class="projects">
+        <article class="project"><div class="projecttop"><span>PROJECT_001</span><span>IN PROGRESS</span></div><h3>پروژه‌های وب من</h3><p>به‌زودی نمونه‌کارها و تجربه‌های برنامه‌نویسی من در این بخش قرار می‌گیرن.</p><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span></article>
+        <article class="project"><div class="projecttop"><span>PROJECT_002</span><span>COMING SOON</span></div><h3>ایده بعدی</h3><p>این قسمت برای پروژه بعدی آماده شده؛ جایی برای نمایش ایده‌هایی که به کد تبدیل می‌شن.</p><span class="tag">CREATIVE</span><span class="tag">BUILD</span></article>
+      </div>
+    </section>
+
+    <section class="wrap section reveal" id="contact">
+      <div class="sectionhead"><h2>ارتباط با من</h2><span>// GET_IN_TOUCH</span></div>
+      <div class="card contact"><div><h3 style="margin:0 0 8px;color:var(--green)">یه ایده خوب تو ذهنته؟</h3><p>برای همکاری، گفت‌وگو یا دیدن پروژه‌های جدید، از راه‌های ارتباطی زیر استفاده کن.</p></div><a class="btn primary" href="mailto:hello@example.com">ارسال ایمیل ↗</a></div>
+    </section>
+  </main>
+  <footer class="wrap footer"><span>© 2026 ILIYA.DEV — ALL RIGHTS RESERVED</span><span>DESIGNED WITH CODE & CURIOSITY</span></footer>
+  <script>
+    const words=['WEB DEVELOPMENT','CREATIVE CODING','FRONT-END DESIGN','ALWAYS LEARNING'];
+    let wi=0,ci=0,deleting=false;const target=document.getElementById('typed');
+    function type(){const word=words[wi];target.textContent=word.slice(0,ci);if(!deleting&&ci<word.length){ci++;setTimeout(type,75)}else if(!deleting){deleting=true;setTimeout(type,1100)}else if(ci>0){ci--;setTimeout(type,35)}else{deleting=false;wi=(wi+1)%words.length;setTimeout(type,300)}}
+    type();
+    const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')}),{threshold:.12});
+    document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+  </script>
+</body>
+</html>
